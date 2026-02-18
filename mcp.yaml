@@ -1,0 +1,14 @@
+name: myexamplemcpserver
+framework: fastmcp-python
+version: 0.1.0
+description: MCP server built with fastmcp-python
+secrets:
+    local:
+        enabled: false
+        provider: env
+        file: .env.local
+runtimeHint: python
+runtimeArgs:
+    - src/main.py
+created_at: 2026-02-18T16:26:15.687618-05:00
+updated_at: 2026-02-18T16:26:15.80468-05:00
